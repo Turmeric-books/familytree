@@ -1,0 +1,7 @@
+{
+  "name": "Lineage: Family Heritage & Tree",
+  "description": "A sophisticated genealogical platform to explore family history, visualize lineage through interactive trees, and discover historical records using AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
